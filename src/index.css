@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", "Be Vietnam Pro", sans-serif;
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1b2219;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.pixel-canvas {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* World-matched dark walnut & parchment pixel frame */
+.eco-panel {
+  background-color: rgba(31, 27, 22, 0.94);
+  border: 2px solid #594b3a;
+  box-shadow:
+    inset 0 1px 0 rgba(243, 235, 216, 0.14),
+    inset 0 -2px 0 rgba(12, 10, 8, 0.45),
+    0 6px 18px rgba(8, 10, 7, 0.55);
+}
+
+.eco-panel-soft {
+  background-color: rgba(41, 35, 28, 0.9);
+  border: 1px solid #4e4234;
+}
+
+.eco-btn {
+  background-color: #362e24;
+  border: 1px solid #635340;
+  color: #f3ebd8;
+  box-shadow: inset 0 1px 0 rgba(243, 235, 216, 0.12), inset 0 -2px 0 rgba(12, 10, 8, 0.4);
+  transition: background-color 120ms ease, border-color 120ms ease, transform 80ms ease;
+}
+
+.eco-btn:hover:not(:disabled) {
+  background-color: #463c2f;
+  border-color: #8c7557;
+}
+
+.eco-btn:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.4);
+}
+
+.eco-btn:focus-visible {
+  outline: 2px solid #e2a84b;
+  outline-offset: 2px;
+}
+
+.eco-btn-active {
+  background-color: #4c643b;
+  border-color: #93b86d;
+  color: #f7f4e8;
+  box-shadow: inset 0 1px 0 rgba(247, 244, 232, 0.25), inset 0 -2px 0 rgba(20, 30, 14, 0.45);
+}
+
+.eco-btn-primary {
+  background-color: #5c7c41;
+  border: 2px solid #a8cb7c;
+  color: #fbf8ee;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -3px 0 rgba(27, 42, 18, 0.6),
+    0 6px 20px rgba(0, 0, 0, 0.45);
+  transition: background-color 120ms ease, transform 100ms ease, border-color 120ms ease;
+}
+
+.eco-btn-primary:hover:not(:disabled) {
+  background-color: #6b8e4c;
+  border-color: #c3e29b;
+}
+
+.eco-btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.eco-btn-primary:focus-visible {
+  outline: 2px solid #f0be67;
+  outline-offset: 3px;
+}
+
+.eco-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.eco-scroll::-webkit-scrollbar-track {
+  background: #1b1713;
+}
+
+.eco-scroll::-webkit-scrollbar-thumb {
+  background: #5c4e3d;
+}
+
+.eco-scroll::-webkit-scrollbar-thumb:hover {
+  background: #7d6952;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

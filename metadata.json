@@ -1,0 +1,6 @@
+{
+  "name": "Little Ecosystem",
+  "description": "Trò chơi mô phỏng hệ sinh thái pixel 2D tự vận hành với ngày đêm, bốn mùa, đa dạng quần xã và chu trình sinh học hoàn chỉnh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
